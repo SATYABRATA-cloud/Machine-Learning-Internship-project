@@ -8,7 +8,8 @@ The objective was to apply **machine learning techniques** to analyze and predic
 ---
 
 ## 🛠 Tools & Technologies
-
+* **Jarvis Website** - For Collection ICSD number of elements.
+* **Jarvis Tool** - For Collecting features of these 10471 elements.
 * **Python** – Data preprocessing, model building, and evaluation
 * **Pandas, NumPy** – Data handling and numerical analysis
 * **Scikit-learn, XGBoost** – Machine learning algorithms and model training
@@ -27,6 +28,7 @@ The objective was to apply **machine learning techniques** to analyze and predic
   * Random Forest Regressor
   * Support Vector Regressor (SVR)
   * XGBoost Regressor
+  * ANN
 * Analyze accuracy, error metrics, and model robustness
 * Interpret physical significance of predictions in **materials science**
 
